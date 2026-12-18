@@ -1,0 +1,33 @@
+# Local data and credentials must remain outside this repository.
+# Browser upload can bypass this file; review the selected files manually.
+/.venv/
+/venv/
+/private/
+/work/
+/runs/
+/runtime/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+.pgpass
+*.xlsx
+*.xls
+*.pptx
+*.docx
+*.jsonl
+*.dump
+*.backup
+*.log
+*.sqlite*
+asserted.ttl
+materialized.ttl
+expected.json
+source_bindings.json
+source_locations.json
+source_witnesses.json
+.DS_Store
+Thumbs.db
