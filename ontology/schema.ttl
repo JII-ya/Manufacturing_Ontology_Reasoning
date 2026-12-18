@@ -1,0 +1,84 @@
+@prefix op: <https://example.org/moe/operational/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+op:O01 a owl:Ontology .
+
+op:candidateResult a owl:ObjectProperty ;
+    rdfs:domain op:PlanSnapshotRecord ;
+    rdfs:range op:ProductionReportRecord ;
+    owl:propertyChainAxiom ( op:planKey op:keyResult ) .
+
+op:collectionScope a owl:DatatypeProperty .
+
+op:dailyMissingCount a owl:DatatypeProperty .
+
+op:dailyNumericCount a owl:DatatypeProperty .
+
+op:dailyNumericSum a owl:DatatypeProperty .
+
+op:identityStatus a owl:DatatypeProperty .
+
+op:locator a owl:DatatypeProperty .
+
+op:modelExpression a owl:DatatypeProperty .
+
+op:org a owl:DatatypeProperty .
+
+op:periodQty a owl:DatatypeProperty .
+
+op:planResultFlag a owl:DatatypeProperty .
+
+op:pst a owl:DatatypeProperty .
+
+op:pstDateTimeLexical a owl:DatatypeProperty .
+
+op:recordId a owl:DatatypeProperty .
+
+op:remainQty a owl:DatatypeProperty .
+
+op:reportedQuantity a owl:DatatypeProperty .
+
+op:resultKey a owl:ObjectProperty ;
+    rdfs:domain op:ProductionReportRecord ;
+    rdfs:range op:CollectionScopedAssociationKey ;
+    owl:inverseOf op:keyResult .
+
+op:role a owl:DatatypeProperty .
+
+op:snapshotResultQty a owl:DatatypeProperty .
+
+op:source a owl:ObjectProperty ;
+    rdfs:domain op:ManufacturingRecord ;
+    rdfs:range op:SourceFile .
+
+op:sourceHash a owl:DatatypeProperty .
+
+op:woQty a owl:DatatypeProperty .
+
+op:workOrder a owl:DatatypeProperty .
+
+op:workOrderStatus a owl:DatatypeProperty .
+
+op:SourceFile a owl:Class .
+
+op:planKey a owl:ObjectProperty ;
+    rdfs:domain op:PlanSnapshotRecord ;
+    rdfs:range op:CollectionScopedAssociationKey .
+
+op:PlanSnapshotRecord a owl:Class ;
+    rdfs:subClassOf op:ManufacturingRecord ;
+    owl:disjointWith op:ProductionReportRecord .
+
+op:keyResult a owl:ObjectProperty ;
+    rdfs:domain op:CollectionScopedAssociationKey ;
+    rdfs:range op:ProductionReportRecord .
+
+op:CollectionScopedAssociationKey a owl:Class .
+
+op:ManufacturingRecord a owl:Class .
+
+op:ProductionReportRecord a owl:Class ;
+    rdfs:subClassOf op:ManufacturingRecord .
+

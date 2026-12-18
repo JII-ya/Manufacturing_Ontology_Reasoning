@@ -1,0 +1,13 @@
+@prefix op: <https://example.org/moe/operational/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+op:RecordShape a sh:NodeShape; sh:targetClass op:ManufacturingRecord;
+ sh:property [sh:path op:recordId;sh:minCount 1;sh:maxCount 1;sh:datatype xsd:string];
+ sh:property [sh:path op:source;sh:minCount 1;sh:maxCount 1;sh:class op:SourceFile];
+ sh:property [sh:path op:locator;sh:minCount 1;sh:maxCount 1;sh:datatype xsd:string];
+ sh:property [sh:path op:role;sh:minCount 1;sh:maxCount 1].
+op:PlanShape a sh:NodeShape;sh:targetClass op:PlanSnapshotRecord;
+ sh:property [sh:path op:org;sh:maxCount 0;sh:message "The selected plan source has no ORG field: do not impute it from matched reports."];
+ sh:property [sh:path op:role;sh:hasValue "plan_snapshot"].
+op:ResultShape a sh:NodeShape;sh:targetClass op:ProductionReportRecord;
+ sh:property [sh:path op:role;sh:hasValue "reported_result_row"].

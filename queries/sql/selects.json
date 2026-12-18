@@ -1,0 +1,10 @@
+{
+  "all_records": "SELECT id FROM all_records",
+  "plan_records": "SELECT id FROM plan",
+  "result_records": "SELECT id FROM report",
+  "candidate_pairs": "SELECT plan_id,result_id FROM candidate_pairs",
+  "unmatched_plan": "SELECT id FROM plan p WHERE NOT EXISTS(SELECT 1 FROM candidate_pairs c WHERE c.plan_id=p.id)",
+  "unmatched_result": "SELECT id FROM report r WHERE NOT EXISTS(SELECT 1 FROM candidate_pairs c WHERE c.result_id=r.id)",
+  "wo_arithmetic_difference": "SELECT id FROM plan WHERE wo_qty <> remain_qty+snapshot_result_qty",
+  "period_arithmetic_difference": "SELECT p.id FROM plan p JOIN daily_sum d USING(id) WHERE p.period_qty<>d.amount"
+}

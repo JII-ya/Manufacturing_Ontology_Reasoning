@@ -1,0 +1,24 @@
+{
+  "study": "S1",
+  "query_names": [
+    "all_records",
+    "plan_records",
+    "result_records",
+    "candidate_pairs",
+    "unmatched_plan",
+    "unmatched_result",
+    "wo_arithmetic_difference",
+    "period_arithmetic_difference"
+  ],
+  "methods": [
+    "B0",
+    "B1",
+    "O1",
+    "minus_inverse",
+    "minus_chain",
+    "minus_subclass"
+  ],
+  "path_control_outside_CQ_denominator": true,
+  "CQ_denominator": 8,
+  "release_execution_status": "NOT_RUN_STATIC_REVIEW_ONLY"
+}

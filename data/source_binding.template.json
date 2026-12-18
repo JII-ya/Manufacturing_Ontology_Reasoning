@@ -1,0 +1,35 @@
+{
+  "study": null,
+  "scope": null,
+  "sources": {
+    "PLAN": {
+      "source_path": null,
+      "sheet": null,
+      "file_id": null,
+      "sha256": null
+    },
+    "REPORT": {
+      "source_path": null,
+      "sheet": null,
+      "file_id": null,
+      "sha256": null
+    }
+  },
+  "columns": {
+    "PLAN": {
+      "work_order": null,
+      "date": null,
+      "code_fields": {},
+      "quantities": {},
+      "daily": [],
+      "selected_columns": []
+    },
+    "REPORT": {
+      "work_order": null,
+      "date": null,
+      "code_fields": {},
+      "quantities": {},
+      "selected_columns": []
+    }
+  }
+}

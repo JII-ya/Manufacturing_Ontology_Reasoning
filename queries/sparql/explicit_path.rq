@@ -1,0 +1,5 @@
+PREFIX op: <https://example.org/moe/operational/>
+SELECT ?plan ?result WHERE {
+ ?p op:planKey/^op:resultKey ?r;op:recordId ?plan.
+ ?r op:recordId ?result.
+}

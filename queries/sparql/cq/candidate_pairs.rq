@@ -1,0 +1,1 @@
+PREFIX op: <https://example.org/moe/operational/> SELECT ?plan ?result WHERE {?p op:candidateResult ?r; op:recordId ?plan. ?r op:recordId ?result}

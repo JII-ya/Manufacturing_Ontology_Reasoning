@@ -1,0 +1,1 @@
+PREFIX op: <https://example.org/moe/operational/> SELECT ?id WHERE {?p a op:PlanSnapshotRecord; op:recordId ?id. FILTER NOT EXISTS {?p op:candidateResult ?r}}

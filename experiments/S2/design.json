@@ -1,0 +1,19 @@
+{
+  "study": "S2",
+  "query_names": [
+    "all_records",
+    "plan_records",
+    "result_records",
+    "candidate_pairs",
+    "unmatched_plan",
+    "unmatched_result"
+  ],
+  "methods": [
+    "SQL",
+    "O1",
+    "PATH"
+  ],
+  "path_control_outside_CQ_denominator": true,
+  "CQ_denominator": 6,
+  "release_execution_status": "NOT_RUN_STATIC_REVIEW_ONLY"
+}

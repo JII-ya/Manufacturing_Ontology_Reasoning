@@ -1,0 +1,1 @@
+PREFIX op: <https://example.org/moe/operational/> SELECT ?id WHERE {?p a op:PlanSnapshotRecord; op:recordId ?id; op:woQty ?w; op:remainQty ?rem; op:snapshotResultQty ?s. FILTER(?w != (?rem + ?s))}

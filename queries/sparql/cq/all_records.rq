@@ -1,0 +1,1 @@
+PREFIX op: <https://example.org/moe/operational/> SELECT ?id WHERE {?r a op:ManufacturingRecord; op:recordId ?id}
